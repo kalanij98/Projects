@@ -41,7 +41,7 @@ A Python tool using the **Anthropic Claude API** with live web search that:
 ## Demo
 
 <a href="https://github.com/user-attachments/assets/a6c31997-4e2d-4e11-9d6d-a1685be38b5e" target="_blank">
-  <img src="https://img.shields.io/badge/Demo%20Video%20%E2%9E%A1%EF%B8%8F-f2d305?logo=googledrive" alt="Watch Demo" height="40" />
+  <img src="https://img.shields.io/badge/Demo%20Video%20%E2%9E%A1%EF%B8%8F-f2d305" alt="Watch Demo" height="40" />
 </a>
 
 Screen recording showing the tool running end-to-end — from terminal to formatted Excel output.
